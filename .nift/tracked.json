@@ -1,0 +1,13 @@
+{
+  "tracked": [
+    { "name": "/", "title": "f1-dash | Formula 1 live timing", "template": "templates/static.html" },
+    { "name": "help/", "title": "Help | f1-dash", "template": "templates/static.html" },
+    { "name": "schedule/", "title": "Schedule | f1-dash", "template": "templates/app.html" },
+    { "name": "dashboard/", "title": "Live Dashboard | f1-dash", "template": "templates/app.html" },
+    { "name": "dashboard/settings/", "title": "Settings | f1-dash", "template": "templates/app.html" },
+    { "name": "dashboard/standings/", "title": "Standings | f1-dash", "template": "templates/app.html" },
+    { "name": "dashboard/track-map/", "title": "Track Map | f1-dash", "template": "templates/app.html" },
+    { "name": "dashboard/weather/", "title": "Weather | f1-dash", "template": "templates/app.html" },
+    { "name": "dashboard/driver/", "title": "Driver | f1-dash", "template": "templates/app.html" }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "config": {
+    "content-dir": "content/",
+    "content-ext": ".html",
+    "output-dir": "public/",
+    "output-ext": ".html",
+    "default-template": "templates/app.html",
+    "build-threads": 4,
+    "incremental-mode": "hybrid",
+    "minify-exts": []
+  },
+  "tasks": {
+    "build": "bash scripts/build.sh",
+    "client": "npx vite build",
+    "ssr": "npx vite build --ssr app/ssr.tsx --outDir dist-ssr && node scripts/render-static.mjs",
+    "verify": "python3 scripts/verify.py"
+  }
+}

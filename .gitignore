@@ -1,0 +1,16 @@
+node_modules/
+dist-ssr/
+public/assets/
+public/index.html
+public/help/
+public/schedule/
+public/dashboard/
+public/dashboard.html
+.nift/public/
+.nift/*.json
+!/.nift/config.json
+!/.nift/tracked.json
+.nift/.lock
+.nift/identity-stage1/
+__pycache__/
+*.pyc

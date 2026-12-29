@@ -1,0 +1,35 @@
+{
+  "name": "f1-dash-nift-faithful",
+  "version": "4.0.7",
+  "private": true,
+  "description": "Faithful Nift experimental migration of slowlydev/f1-dash (unofficial, not affiliated)",
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "build:client": "vite build",
+    "build": "bash scripts/build.sh",
+    "start": "node scripts/fixture-server.mjs"
+  },
+  "dependencies": {
+    "@headlessui/react": "2.2.10",
+    "clsx": "2.1.1",
+    "maplibre-gl": "6.21.0",
+    "moment": "2.31.0",
+    "motion": "15.0.0",
+    "pako": "3.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "^4.6.7",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "5.0.4",
+    "postcss": "8.5.6",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "vite": "7.1.9"
+  }
+}

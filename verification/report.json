@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "issues": [],
+  "routes": 9,
+  "checks": {
+    "Race Control": true,
+    "Settings": true,
+    "Map": true,
+    "TRACK LIMITS": true
+  },
+  "output_bytes": 4370568,
+  "bundle_bytes": 1843786
+}
