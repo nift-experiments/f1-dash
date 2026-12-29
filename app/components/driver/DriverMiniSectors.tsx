@@ -27,7 +27,7 @@ export default function DriverMiniSectors({ sectors = [], bestSectors }: Props) 
 					<div className={clsx("flex", showMiniSectors ? "items-center gap-1" : "flex-col")}>
 						<p
 							className={clsx("text-lg leading-none font-medium tabular-nums", {
-								"text-violet-600!": sector.OverallFastest,
+								"text-violet-300!": sector.OverallFastest,
 								"text-emerald-500!": sector.PersonalFastest,
 								"text-zinc-500": !sector.Value,
 							})}
@@ -38,7 +38,7 @@ export default function DriverMiniSectors({ sectors = [], bestSectors }: Props) 
 						{showBestSectors && (
 							<p
 								className={clsx("text-sm leading-none text-zinc-500 tabular-nums", {
-									"text-violet-600!": bestSectors?.[i].Position === 1,
+									"text-violet-300!": bestSectors?.[i].Position === 1,
 								})}
 							>
 								{bestSectors && bestSectors[i].Value ? bestSectors[i].Value : "-- ---"}

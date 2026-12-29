@@ -83,7 +83,7 @@ export default function Home() {
 					constant growth and lastly the fact that some people did not respect the OpenSource nature and liscense of the
 					project. I decided to slowdown the development and focus on basic maintenance and the development of a new
 					project called{" "}
-					<a className="text-blue-500" target="_blank" href="https://nitrous.software">
+					<a className="text-blue-500 underline" target="_blank" href="https://nitrous.software">
 						nitrous
 					</a>
 					. I will post some updates from time to time on Discord or the Website.

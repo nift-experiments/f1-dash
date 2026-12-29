@@ -23,44 +23,44 @@ export default function SettingsPage() {
 			<h2 className="my-4 text-2xl">Visual</h2>
 
 			<div className="flex gap-2">
-				<Toggle enabled={settings.carMetrics} setEnabled={(v) => settings.setCarMetrics(v)} />
+				<Toggle enabled={settings.carMetrics} setEnabled={(v) => settings.setCarMetrics(v)} label="Show Car Metrics (RPM, Gear, Speed)" />
 				<p className="text-zinc-500">Show Car Metrics (RPM, Gear, Speed)</p>
 			</div>
 
 			<div className="flex gap-2">
-				<Toggle enabled={settings.showCornerNumbers} setEnabled={(v) => settings.setShowCornerNumbers(v)} />
+				<Toggle enabled={settings.showCornerNumbers} setEnabled={(v) => settings.setShowCornerNumbers(v)} label="Show Corner Numbers on Track Map" />
 				<p className="text-zinc-500">Show Corner Numbers on Track Map</p>
 			</div>
 
 			<div className="flex gap-2">
-				<Toggle enabled={settings.tableHeaders} setEnabled={(v) => settings.setTableHeaders(v)} />
+				<Toggle enabled={settings.tableHeaders} setEnabled={(v) => settings.setTableHeaders(v)} label="Show Driver Table Header" />
 				<p className="text-zinc-500">Show Driver Table Header</p>
 			</div>
 
 			<div className="flex gap-2">
-				<Toggle enabled={settings.showBestSectors} setEnabled={(v) => settings.setShowBestSectors(v)} />
+				<Toggle enabled={settings.showBestSectors} setEnabled={(v) => settings.setShowBestSectors(v)} label="Show Drivers Best Sectors" />
 				<p className="text-zinc-500">Show Drivers Best Sectors</p>
 			</div>
 
 			<div className="flex gap-2">
-				<Toggle enabled={settings.showMiniSectors} setEnabled={(v) => settings.setShowMiniSectors(v)} />
+				<Toggle enabled={settings.showMiniSectors} setEnabled={(v) => settings.setShowMiniSectors(v)} label="Show Drivers Mini Sectors" />
 				<p className="text-zinc-500">Show Drivers Mini Sectors</p>
 			</div>
 
 			<div className="flex gap-2">
-				<Toggle enabled={settings.oledMode} setEnabled={(v) => settings.setOledMode(v)} />
+				<Toggle enabled={settings.oledMode} setEnabled={(v) => settings.setOledMode(v)} label="OLED Mode (Pure Black Background)" />
 				<p className="text-zinc-500">OLED Mode (Pure Black Background)</p>
 			</div>
 
 			<div className="flex gap-2">
-				<Toggle enabled={settings.useSafetyCarColors} setEnabled={(v) => settings.setUseSafetyCarColors(v)} />
+				<Toggle enabled={settings.useSafetyCarColors} setEnabled={(v) => settings.setUseSafetyCarColors(v)} label="Use Safety Car Colors" />
 				<p className="text-zinc-500">Use Safety Car Colors</p>
 			</div>
 
 			<h2 className="my-4 text-2xl">Race Control</h2>
 
 			<div className="flex gap-2">
-				<Toggle enabled={settings.raceControlChime} setEnabled={(v) => settings.setRaceControlChime(v)} />
+				<Toggle enabled={settings.raceControlChime} setEnabled={(v) => settings.setRaceControlChime(v)} label="Play Chime on new Race Control Message" />
 				<p className="text-zinc-500">Play Chime on new Race Control Message</p>
 			</div>
 
@@ -119,7 +119,7 @@ export default function SettingsPage() {
 				<p className="text-zinc-500">Delay in seconds</p>
 			</div>
 
-			<Button className="mt-2 bg-red-500!" onClick={() => settings.setDelay(0)}>
+			<Button className="mt-2 bg-red-500! text-black!" onClick={() => settings.setDelay(0)}>
 				Reset delay
 			</Button>
 

@@ -47,7 +47,7 @@ export default function Round({ round, nextName }: Props) {
 	const countryCode = countryCodeMap[round.countryName];
 
 	return (
-		<div className={clsx(round.over && "opacity-50")}>
+		<div >
 			<div className="flex items-center justify-between border-b border-zinc-800 pb-2">
 				<div className="flex items-center gap-2">
 					<div className="flex items-center gap-2">
@@ -81,7 +81,7 @@ export default function Round({ round, nextName }: Props) {
 							{day.sessions.map((session, j) => (
 								<div
 									key={`round.day.${i}.session.${j}`}
-									className={clsx("flex flex-col", !round.over && utc(session.end).isBefore(now()) && "opacity-50")}
+									className="flex flex-col"
 								>
 									<p className="w-28 overflow-hidden text-ellipsis whitespace-nowrap sm:w-auto">{session.kind}</p>
 

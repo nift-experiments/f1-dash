@@ -43,7 +43,7 @@ export function RaceControlMessage({ msg, gmtOffset }: Props) {
 					)}
 					<time dateTime={localTime}>{localTime}</time>
 					{"·"}
-					<time className="text-zinc-700" dateTime={trackTime}>
+					<time className="text-zinc-400" dateTime={trackTime}>
 						{trackTime}
 					</time>
 				</div>

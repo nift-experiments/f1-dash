@@ -20,7 +20,7 @@ export default function WeekendSchedule({ sessions }: Props) {
 					<div className="grid grid-rows-2 gap-2">
 						{day.sessions.map((session, j) => (
 							<div
-								className={clsx("flex flex-col", utc(session.end).isBefore(now()) && "opacity-50")}
+								className="flex flex-col"
 								key={`next.round.day.${i}.session.${j}`}
 							>
 								<p className="w-28 overflow-hidden text-ellipsis whitespace-nowrap sm:w-auto">{session.kind}</p>

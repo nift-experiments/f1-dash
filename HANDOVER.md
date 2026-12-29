@@ -329,3 +329,4 @@ Prefer documented Nift behaviour and the existing project structure over guessin
 - Do not compare dynamic server-rendered upstream routes with pre-generated Nift routes without qualification.
 - Final benchmark summary: Experiment A faithful: 9 routes; upstream Next 16.5 clean 14.43 s; faithful complete cold 6.27 s; Nift-only render 13.2 ms; 23/23 browser checks; benchmarks in benchmarks/, report https://lab.nift.dev/sites/f1-dash/.
 - Infrastructure: single shared Linode g8-dedicated-16-4 3.765 h, estimated $0.79 total; instance deleted and no campaign resources remain. Raw evidence: benchmarks/ and verification/.
+- Round two (Operation 1.80): esbuild+PostCSS build 0.856 s complete cold, accessibility axe 0, Lighthouse accessibility 98; evidence benchmarks/r2-* and docs/BENCHMARKS.md.

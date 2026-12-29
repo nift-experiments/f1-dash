@@ -25,7 +25,7 @@ export default function DriverHistoryTires({ stints }: Props) {
 							/>
 						)}
 
-						<p className="text-sm leading-none font-medium whitespace-nowrap text-zinc-600">{stint.TotalLaps}L</p>
+						<p className="text-sm leading-none font-medium whitespace-nowrap text-zinc-400">{stint.TotalLaps}L</p>
 					</div>
 				))}
 

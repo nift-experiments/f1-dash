@@ -22,7 +22,7 @@ export default function Footer() {
 
 				<p>
 					Get{" "}
-					<Link className="text-blue-500" href="/help">
+					<Link className="text-blue-500 underline" href="/help">
 						Help
 					</Link>
 					.
@@ -47,7 +47,7 @@ type TextLinkProps = {
 
 const TextLink = ({ website, children }: TextLinkProps) => {
 	return (
-		<a className="text-blue-500" target="_blank" href={website}>
+		<a className="text-blue-500 underline" target="_blank" href={website}>
 			{children}
 		</a>
 	);

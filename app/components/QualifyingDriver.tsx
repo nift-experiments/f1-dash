@@ -93,7 +93,7 @@ export default function DriverQuali({
 						<p
 							className={clsx("text-center text-lg leading-none font-semibold", {
 								"text-zinc-500!": !sector.Value,
-								"text-violet-500": sector.OverallFastest,
+								"text-violet-300": sector.OverallFastest,
 								"text-emerald-500": sector.PersonalFastest,
 								"text-yellow-500": !sector.OverallFastest && !sector.PersonalFastest,
 							})}

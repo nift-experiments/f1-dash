@@ -54,7 +54,7 @@ export default function HelpPage() {
 				</div>
 
 				<div className="flex gap-1">
-					<p className="flex items-center gap-1 text-violet-500">
+					<p className="flex items-center gap-1 text-violet-300">
 						<span className="size-4 rounded-md bg-violet-500" /> Purple
 					</p>
 					<p>Overall best</p>

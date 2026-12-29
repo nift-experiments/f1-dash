@@ -23,7 +23,7 @@ export default function DriverCarMetrics({ carData }: Props) {
 				<p className="text-right font-mono leading-none font-medium">
 					{speedUnit === "metric" ? carData[2] : convertKmhToMph(carData[2])}
 				</p>
-				<p className="text-sm leading-none text-zinc-600">{speedUnit === "metric" ? "km/h" : "mp/h"}</p>
+				<p className="text-sm leading-none text-zinc-400">{speedUnit === "metric" ? "km/h" : "mp/h"}</p>
 			</div>
 
 			<div className="flex flex-col">

@@ -17,9 +17,13 @@ See `MIGRATION.md`, `investigation/BASELINE.md`, `investigation/STATUS.md`, `inv
 
 ```sh
 # Nift v4.24.0 is required; set NIFT_BIN if it is not on PATH.
-bash scripts/build.sh          # or the commands documented in HANDOVER.md
+npm ci                         # install pinned build dependencies
+bash scripts/build.sh          # esbuild + PostCSS/Tailwind client/SSR/static + Nift (round two default)
+# Legacy Vite pipeline: LEGACY_VITE=1 bash scripts/build.sh
 python3 scripts/verify.py      # correctness checks
 ```
+
+Round two adds `scripts/build-fast.mjs` (esbuild client + SSR bundles, Tailwind 4 via PostCSS, static SSR render) and accessibility fixes while retaining the React application and its behaviour.
 
 Measurement boundaries, raw evidence and benchmark results are recorded in `docs/` and in the operation campaign workspace. Do not compare a Nift publication stage against a dynamic Next.js/Sphinx serving stage without noting the difference.
 

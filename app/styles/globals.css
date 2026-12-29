@@ -10,6 +10,7 @@
 
 	--color-popover: rgba(37, 37, 37, 0.9);
 	--color-pane: oklch(18% 0.005 285.82);
+	--color-zinc-500: #a1a1aa;
 }
 
 @layer utilities {

@@ -16,7 +16,7 @@ export default function DriverViolations({ driver, driverViolations, driversTimi
 		<div className="flex gap-2 p-1.5" key={`violation.${driver.RacingNumber}`}>
 			<DriverTag className="h-fit" teamColor={driver.TeamColour} short={driver.Tla} />
 
-			<div className="flex flex-col justify-around text-sm leading-none text-zinc-600">
+			<div className="flex flex-col justify-around text-sm leading-none text-zinc-400">
 				<p>
 					{driverViolations} Violation{driverViolations > 1 ? "s" : ""}
 					{driverViolations > 4 && <span> - {Math.round(driverViolations / 5) * 5}s Penalty</span>}

@@ -49,7 +49,7 @@ export default function TrackViolations() {
 		<div className="flex flex-col gap-0.5">
 			{violationDrivers && violationDrivers.length < 1 && (
 				<div className="flex h-96 w-full flex-col items-center justify-center">
-					<p className="text-gray-500">No violations yet</p>
+					<p className="text-zinc-400">No violations yet</p>
 				</div>
 			)}
 

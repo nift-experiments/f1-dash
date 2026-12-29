@@ -86,7 +86,7 @@ export default function RadioMessage({ driver, capture, basePath, gmtOffset }: P
 			<div className="flex items-center gap-1 text-sm leading-none text-zinc-500">
 				<time dateTime={localTime}>{localTime}</time>
 				{"·"}
-				<time className="text-zinc-700" dateTime={trackTime}>
+				<time className="text-zinc-400" dateTime={trackTime}>
 					{trackTime}
 				</time>
 			</div>
