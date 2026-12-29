@@ -320,10 +320,12 @@ Prefer documented Nift behaviour and the existing project structure over guessin
 
 ## Current project handover — f1-dash (faithful)
 
-- Status: implementation and verification complete; benchmark/publication campaign in progress (2026-12-30).
+- Status: complete engineering migration, Linode benchmarks, verification and Nift Labs report publication (2026-12-29/30).
 - Upstream pinned at `7d566ab79e21a2a40da6f8dcd961a397cffe86a3` from https://github.com/slowlydev/f1-dash.
 - Nift v4.24.0 binary SHA-256 `43f8c7767b05923360f1ea9abf7c6754eb75179188ad608fa379af79aa637b92`.
 - Architecture: Faithful experimental migration retaining the upstream React 19 dashboard components, Rust realtime/API services and live SSE behaviour with Nift publishing the static shells and static routes.
 - Reproduction: see `README.md` and `docs/`.
 - Verification: run `python3 scripts/verify.py` after building. Browser/fixture checks and benchmark receipts live in the campaign evidence.
 - Do not compare dynamic server-rendered upstream routes with pre-generated Nift routes without qualification.
+- Final benchmark summary: Experiment A faithful: 9 routes; upstream Next 16.5 clean 14.43 s; faithful complete cold 6.27 s; Nift-only render 13.2 ms; 23/23 browser checks; benchmarks in benchmarks/, report https://lab.nift.dev/sites/f1-dash/.
+- Infrastructure: single shared Linode g8-dedicated-16-4 3.765 h, estimated $0.79 total; instance deleted and no campaign resources remain. Raw evidence: benchmarks/ and verification/.
