@@ -38,7 +38,8 @@ export default function DelayInput({ className, saveDelay }: Props) {
 			useSettingsStore.subscribe((state, previous) => {
 				const resumed = !state.delayIsPaused && state.delayIsPaused !== previous.delayIsPaused;
 				const pausedDelayChanged = state.delayIsPaused && state.delay !== previous.delay;
-				if (resumed || pausedDelayChanged) setDelayState(state.delay.toString());
+				const delayChanged = state.delay !== previous.delay;
+				if (resumed || pausedDelayChanged || delayChanged) setDelayState(state.delay.toString());
 			}),
 		[],
 	);

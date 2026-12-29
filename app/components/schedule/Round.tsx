@@ -57,9 +57,9 @@ export default function Round({ round, nextName }: Props) {
 					{round.name === nextName && (
 						<>
 							{utc().isBetween(utc(round.start), utc(round.end)) ? (
-								<p className="text-indigo-500">Current</p>
+								<p className="text-indigo-300">Current</p>
 							) : (
-								<p className="text-indigo-500">Up Next</p>
+								<p className="text-indigo-300">Up Next</p>
 							)}
 						</>
 					)}

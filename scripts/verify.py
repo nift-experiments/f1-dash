@@ -27,11 +27,13 @@ def main():
         if not (PUB / a).exists(): issues.append(f"missing asset {a}")
     for f in ["scripts/fixture-server.mjs", "app/main.tsx", "app/components/driver/Driver.tsx", "backend/Cargo.toml", "backend/realtime/src/main.rs", "fixtures/session.json", "fixtures/schedule.json", "fixtures/drivers.json", "LICENSE"]:
         if not (ROOT / f).exists(): issues.append(f"missing file {f}")
-    js = (PUB / "assets/app.js").read_text(errors="replace")
+    js_files = sorted((PUB / "assets").rglob("*.js"), key=lambda p: p.relative_to(PUB).as_posix())
+    js = "\n".join(p.read_text(errors="replace") for p in js_files)
     checks = {k: (k in js) for k in ["Race Control", "Settings", "Map", "TRACK LIMITS"]}
     for k, ok in checks.items():
         if not ok: issues.append(f"bundle missing feature {k}")
-    rep = {"ok": not issues, "issues": issues, "routes": len(ROUTES), "checks": checks, "output_bytes": sum(p.stat().st_size for p in PUB.rglob("*") if p.is_file()), "bundle_bytes": len(js)}
+    client_js_bytes = sum(p.stat().st_size for p in js_files)
+    rep = {"ok": not issues, "issues": issues, "routes": len(ROUTES), "checks": checks, "output_bytes": sum(p.stat().st_size for p in PUB.rglob("*") if p.is_file()), "bundle_bytes": client_js_bytes, "app_js_bytes": (PUB / "assets/app.js").stat().st_size, "js_files": len(js_files)}
     (ROOT / "verification" / "report.json").write_text(json.dumps(rep, indent=2) + "\n")
     print(json.dumps(rep, indent=2))
     if issues: sys.exit(1)

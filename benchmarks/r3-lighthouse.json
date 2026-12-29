@@ -1,0 +1,38 @@
+{
+  "home": {
+    "cats": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": "1.1\u00a0s",
+    "tbt": "0\u00a0ms",
+    "cls": "0.038",
+    "bytes": "Total size was 62\u00a0KiB"
+  },
+  "dashboard": {
+    "cats": {
+      "performance": 73,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": "5.0\u00a0s",
+    "tbt": "50\u00a0ms",
+    "cls": "0.04",
+    "bytes": "Total size was 972\u00a0KiB"
+  },
+  "settings": {
+    "cats": {
+      "performance": 56,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": "6.1\u00a0s",
+    "tbt": "10\u00a0ms",
+    "cls": "0.255",
+    "bytes": "Total size was 959\u00a0KiB"
+  }
+}

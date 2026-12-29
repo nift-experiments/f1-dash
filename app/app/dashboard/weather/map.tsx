@@ -5,6 +5,14 @@ import { useEffect, useRef, useState } from "react";
 import { Map, Marker } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 
+if (typeof document !== "undefined" && !document.querySelector("link[data-maplibre-css]")) {
+	const link = document.createElement("link");
+	link.rel = "stylesheet";
+	link.href = "/assets/maplibre.css";
+	link.dataset.maplibreCss = "true";
+	document.head.appendChild(link);
+}
+
 import { fetchCoords } from "@/lib/geocode";
 import { getRainviewer } from "@/lib/rainviewer";
 

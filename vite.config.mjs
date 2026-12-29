@@ -18,6 +18,7 @@ export default defineConfig({
       NEXT_PUBLIC_LIVE_URL: "http://localhost:4000",
       version: "4.0.7",
     }),
+    "process.env.SKIP_ENV_VALIDATION": JSON.stringify("1"),
   },
   resolve: {
     alias: [

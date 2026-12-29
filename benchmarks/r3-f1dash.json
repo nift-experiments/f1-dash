@@ -1,0 +1,512 @@
+{
+  "runs": [
+    0.8073,
+    0.8131,
+    0.809,
+    0.8124,
+    0.7943
+  ],
+  "fast_report": {
+    "ok": true,
+    "seconds": 0.653,
+    "stages": {
+      "client_js": 0.266,
+      "css": 0.133,
+      "ssr": 0.044,
+      "render_static": 0.18,
+      "assets": 0.029
+    },
+    "bytes": {
+      "app_js": 228777,
+      "app_css": 35606,
+      "maplibre_css": 71505,
+      "ssr_js": 63329,
+      "client_assets_raw": 2474655,
+      "client_assets_gzip": 727275,
+      "client_assets_brotli": 681633
+    },
+    "sizes": {
+      "public/assets/app.css": {
+        "raw": 35606,
+        "gzip": 7420,
+        "brotli": 7028
+      },
+      "public/assets/app.js": {
+        "raw": 228777,
+        "gzip": 73976,
+        "brotli": 70519
+      },
+      "public/assets/chunk-3YGC2WY3.js": {
+        "raw": 8381,
+        "gzip": 3546,
+        "brotli": 3404
+      },
+      "public/assets/chunk-4EQXD464.js": {
+        "raw": 559,
+        "gzip": 359,
+        "brotli": 299
+      },
+      "public/assets/chunk-4Q2624SZ.js": {
+        "raw": 8372,
+        "gzip": 3175,
+        "brotli": 3060
+      },
+      "public/assets/chunk-5R2KYOSL.js": {
+        "raw": 129958,
+        "gzip": 45855,
+        "brotli": 44878
+      },
+      "public/assets/chunk-5WBQZJJG.js": {
+        "raw": 748,
+        "gzip": 305,
+        "brotli": 270
+      },
+      "public/assets/chunk-CIOCGWOO.js": {
+        "raw": 1542,
+        "gzip": 688,
+        "brotli": 619
+      },
+      "public/assets/chunk-F5VOHECP.js": {
+        "raw": 1372,
+        "gzip": 695,
+        "brotli": 631
+      },
+      "public/assets/chunk-JE3MPJCU.js": {
+        "raw": 1586,
+        "gzip": 816,
+        "brotli": 742
+      },
+      "public/assets/chunk-K2UQUJ7T.js": {
+        "raw": 711,
+        "gzip": 444,
+        "brotli": 404
+      },
+      "public/assets/chunk-LBEOBG6V.js": {
+        "raw": 4304,
+        "gzip": 1626,
+        "brotli": 1527
+      },
+      "public/assets/chunk-NKFCRMNW.js": {
+        "raw": 317,
+        "gzip": 253,
+        "brotli": 217
+      },
+      "public/assets/chunk-QXIWUMYG.js": {
+        "raw": 525,
+        "gzip": 336,
+        "brotli": 298
+      },
+      "public/assets/chunk-QYOSBQHB.js": {
+        "raw": 1400,
+        "gzip": 769,
+        "brotli": 700
+      },
+      "public/assets/chunk-R6VQYRHA.js": {
+        "raw": 62951,
+        "gzip": 20314,
+        "brotli": 19805
+      },
+      "public/assets/chunk-TMZD32VO.js": {
+        "raw": 547,
+        "gzip": 349,
+        "brotli": 311
+      },
+      "public/assets/chunk-TRSJKIEA.js": {
+        "raw": 433,
+        "gzip": 285,
+        "brotli": 246
+      },
+      "public/assets/chunk-VGZ562NK.js": {
+        "raw": 1147,
+        "gzip": 657,
+        "brotli": 607
+      },
+      "public/assets/chunk-VRE5EXCW.js": {
+        "raw": 9630,
+        "gzip": 3397,
+        "brotli": 3201
+      },
+      "public/assets/chunk-WLBUSIV5.js": {
+        "raw": 22016,
+        "gzip": 8828,
+        "brotli": 8610
+      },
+      "public/assets/chunk-Y2BZSBVZ.js": {
+        "raw": 1405,
+        "gzip": 664,
+        "brotli": 599
+      },
+      "public/assets/chunk-Z2I736Z3.js": {
+        "raw": 75,
+        "gzip": 87,
+        "brotli": 77
+      },
+      "public/assets/chunk-Z2UBFL7I.js": {
+        "raw": 458,
+        "gzip": 325,
+        "brotli": 272
+      },
+      "public/assets/chunk-ZD4VHQVH.js": {
+        "raw": 3370,
+        "gzip": 1580,
+        "brotli": 1502
+      },
+      "public/assets/chunk-ZSQ5A4HC.js": {
+        "raw": 341,
+        "gzip": 241,
+        "brotli": 209
+      },
+      "public/assets/drag-measure-4GZFDIRP.js": {
+        "raw": 1671,
+        "gzip": 718,
+        "brotli": 676
+      },
+      "public/assets/layout-SO3JE5MQ.js": {
+        "raw": 44453,
+        "gzip": 15155,
+        "brotli": 14716
+      },
+      "public/assets/layout-fetched-2DMHKVYK.js": {
+        "raw": 2137,
+        "gzip": 1021,
+        "brotli": 954
+      },
+      "public/assets/maplibre-gl-shared.mjs": {
+        "raw": 0,
+        "gzip": 20,
+        "brotli": 1
+      },
+      "public/assets/maplibre-gl-worker.mjs": {
+        "raw": 524310,
+        "gzip": 151589,
+        "brotli": 140601
+      },
+      "public/assets/maplibre.css": {
+        "raw": 71505,
+        "gzip": 10124,
+        "brotli": 9156
+      },
+      "public/assets/page-2BLP4NHL.js": {
+        "raw": 162259,
+        "gzip": 53256,
+        "brotli": 50932
+      },
+      "public/assets/page-BDVI7NFH.js": {
+        "raw": 8619,
+        "gzip": 2464,
+        "brotli": 2292
+      },
+      "public/assets/page-FECRKNUY.js": {
+        "raw": 3456,
+        "gzip": 1039,
+        "brotli": 944
+      },
+      "public/assets/page-MJ7R6KBO.js": {
+        "raw": 3034,
+        "gzip": 1275,
+        "brotli": 1186
+      },
+      "public/assets/page-TNIVA3CR.js": {
+        "raw": 18203,
+        "gzip": 5225,
+        "brotli": 4906
+      },
+      "public/assets/page-UY5ABMJL.js": {
+        "raw": 14551,
+        "gzip": 4574,
+        "brotli": 4370
+      },
+      "public/assets/page-WEK52TGK.js": {
+        "raw": 1093926,
+        "gzip": 303825,
+        "brotli": 280864
+      }
+    },
+    "initial_route_js": {
+      "route": "/",
+      "files": [
+        "public/assets/app.js",
+        "public/assets/chunk-4Q2624SZ.js",
+        "public/assets/chunk-5R2KYOSL.js",
+        "public/assets/chunk-K2UQUJ7T.js",
+        "public/assets/chunk-LBEOBG6V.js",
+        "public/assets/chunk-NKFCRMNW.js",
+        "public/assets/chunk-QXIWUMYG.js",
+        "public/assets/chunk-TRSJKIEA.js",
+        "public/assets/chunk-VGZ562NK.js",
+        "public/assets/chunk-WLBUSIV5.js",
+        "public/assets/chunk-Y2BZSBVZ.js",
+        "public/assets/chunk-Z2UBFL7I.js",
+        "public/assets/chunk-ZD4VHQVH.js"
+      ],
+      "raw": 401793,
+      "gzip": 138004,
+      "brotli": 132739
+    },
+    "routes_js": {
+      "/": {
+        "files": [
+          "public/assets/app.js",
+          "public/assets/chunk-4Q2624SZ.js",
+          "public/assets/chunk-5R2KYOSL.js",
+          "public/assets/chunk-K2UQUJ7T.js",
+          "public/assets/chunk-LBEOBG6V.js",
+          "public/assets/chunk-NKFCRMNW.js",
+          "public/assets/chunk-QXIWUMYG.js",
+          "public/assets/chunk-TRSJKIEA.js",
+          "public/assets/chunk-VGZ562NK.js",
+          "public/assets/chunk-WLBUSIV5.js",
+          "public/assets/chunk-Y2BZSBVZ.js",
+          "public/assets/chunk-Z2UBFL7I.js",
+          "public/assets/chunk-ZD4VHQVH.js"
+        ],
+        "raw": 401793,
+        "gzip": 138004,
+        "brotli": 132739
+      },
+      "/help/": {
+        "files": [
+          "public/assets/app.js",
+          "public/assets/chunk-4Q2624SZ.js",
+          "public/assets/chunk-5R2KYOSL.js",
+          "public/assets/chunk-F5VOHECP.js",
+          "public/assets/chunk-K2UQUJ7T.js",
+          "public/assets/chunk-LBEOBG6V.js",
+          "public/assets/chunk-NKFCRMNW.js",
+          "public/assets/chunk-QXIWUMYG.js",
+          "public/assets/chunk-TMZD32VO.js",
+          "public/assets/chunk-TRSJKIEA.js",
+          "public/assets/chunk-VGZ562NK.js",
+          "public/assets/chunk-VRE5EXCW.js",
+          "public/assets/chunk-WLBUSIV5.js",
+          "public/assets/chunk-Y2BZSBVZ.js",
+          "public/assets/chunk-Z2UBFL7I.js",
+          "public/assets/chunk-ZD4VHQVH.js",
+          "public/assets/page-TNIVA3CR.js"
+        ],
+        "raw": 431545,
+        "gzip": 147670,
+        "brotli": 141788
+      },
+      "/schedule/": {
+        "files": [
+          "public/assets/app.js",
+          "public/assets/chunk-4EQXD464.js",
+          "public/assets/chunk-4Q2624SZ.js",
+          "public/assets/chunk-5R2KYOSL.js",
+          "public/assets/chunk-K2UQUJ7T.js",
+          "public/assets/chunk-LBEOBG6V.js",
+          "public/assets/chunk-NKFCRMNW.js",
+          "public/assets/chunk-QXIWUMYG.js",
+          "public/assets/chunk-R6VQYRHA.js",
+          "public/assets/chunk-TRSJKIEA.js",
+          "public/assets/chunk-VGZ562NK.js",
+          "public/assets/chunk-WLBUSIV5.js",
+          "public/assets/chunk-Y2BZSBVZ.js",
+          "public/assets/chunk-Z2I736Z3.js",
+          "public/assets/chunk-Z2UBFL7I.js",
+          "public/assets/chunk-ZD4VHQVH.js",
+          "public/assets/page-BDVI7NFH.js"
+        ],
+        "raw": 473997,
+        "gzip": 161228,
+        "brotli": 155212
+      },
+      "/dashboard/": {
+        "files": [
+          "public/assets/app.js",
+          "public/assets/chunk-3YGC2WY3.js",
+          "public/assets/chunk-4EQXD464.js",
+          "public/assets/chunk-4Q2624SZ.js",
+          "public/assets/chunk-5R2KYOSL.js",
+          "public/assets/chunk-5WBQZJJG.js",
+          "public/assets/chunk-CIOCGWOO.js",
+          "public/assets/chunk-F5VOHECP.js",
+          "public/assets/chunk-JE3MPJCU.js",
+          "public/assets/chunk-K2UQUJ7T.js",
+          "public/assets/chunk-LBEOBG6V.js",
+          "public/assets/chunk-NKFCRMNW.js",
+          "public/assets/chunk-QXIWUMYG.js",
+          "public/assets/chunk-QYOSBQHB.js",
+          "public/assets/chunk-R6VQYRHA.js",
+          "public/assets/chunk-TMZD32VO.js",
+          "public/assets/chunk-TRSJKIEA.js",
+          "public/assets/chunk-VGZ562NK.js",
+          "public/assets/chunk-VRE5EXCW.js",
+          "public/assets/chunk-WLBUSIV5.js",
+          "public/assets/chunk-Y2BZSBVZ.js",
+          "public/assets/chunk-Z2I736Z3.js",
+          "public/assets/chunk-Z2UBFL7I.js",
+          "public/assets/chunk-ZD4VHQVH.js",
+          "public/assets/chunk-ZSQ5A4HC.js",
+          "public/assets/layout-SO3JE5MQ.js",
+          "public/assets/page-UY5ABMJL.js"
+        ],
+        "raw": 549929,
+        "gzip": 189299,
+        "brotli": 182093
+      },
+      "/dashboard/settings/": {
+        "files": [
+          "public/assets/app.js",
+          "public/assets/chunk-4EQXD464.js",
+          "public/assets/chunk-4Q2624SZ.js",
+          "public/assets/chunk-5R2KYOSL.js",
+          "public/assets/chunk-5WBQZJJG.js",
+          "public/assets/chunk-CIOCGWOO.js",
+          "public/assets/chunk-JE3MPJCU.js",
+          "public/assets/chunk-K2UQUJ7T.js",
+          "public/assets/chunk-LBEOBG6V.js",
+          "public/assets/chunk-NKFCRMNW.js",
+          "public/assets/chunk-QXIWUMYG.js",
+          "public/assets/chunk-QYOSBQHB.js",
+          "public/assets/chunk-R6VQYRHA.js",
+          "public/assets/chunk-TRSJKIEA.js",
+          "public/assets/chunk-VGZ562NK.js",
+          "public/assets/chunk-VRE5EXCW.js",
+          "public/assets/chunk-WLBUSIV5.js",
+          "public/assets/chunk-Y2BZSBVZ.js",
+          "public/assets/chunk-Z2I736Z3.js",
+          "public/assets/chunk-Z2UBFL7I.js",
+          "public/assets/chunk-ZD4VHQVH.js",
+          "public/assets/chunk-ZSQ5A4HC.js",
+          "public/assets/layout-SO3JE5MQ.js",
+          "public/assets/page-2BLP4NHL.js"
+        ],
+        "raw": 687337,
+        "gzip": 233391,
+        "brotli": 224309
+      },
+      "/dashboard/standings/": {
+        "files": [
+          "public/assets/app.js",
+          "public/assets/chunk-4EQXD464.js",
+          "public/assets/chunk-4Q2624SZ.js",
+          "public/assets/chunk-5R2KYOSL.js",
+          "public/assets/chunk-5WBQZJJG.js",
+          "public/assets/chunk-CIOCGWOO.js",
+          "public/assets/chunk-JE3MPJCU.js",
+          "public/assets/chunk-K2UQUJ7T.js",
+          "public/assets/chunk-LBEOBG6V.js",
+          "public/assets/chunk-NKFCRMNW.js",
+          "public/assets/chunk-QXIWUMYG.js",
+          "public/assets/chunk-R6VQYRHA.js",
+          "public/assets/chunk-TRSJKIEA.js",
+          "public/assets/chunk-VGZ562NK.js",
+          "public/assets/chunk-VRE5EXCW.js",
+          "public/assets/chunk-WLBUSIV5.js",
+          "public/assets/chunk-Y2BZSBVZ.js",
+          "public/assets/chunk-Z2I736Z3.js",
+          "public/assets/chunk-Z2UBFL7I.js",
+          "public/assets/chunk-ZD4VHQVH.js",
+          "public/assets/chunk-ZSQ5A4HC.js",
+          "public/assets/layout-SO3JE5MQ.js",
+          "public/assets/page-FECRKNUY.js"
+        ],
+        "raw": 527134,
+        "gzip": 180405,
+        "brotli": 173621
+      },
+      "/dashboard/track-map/": {
+        "files": [
+          "public/assets/app.js",
+          "public/assets/chunk-3YGC2WY3.js",
+          "public/assets/chunk-4EQXD464.js",
+          "public/assets/chunk-4Q2624SZ.js",
+          "public/assets/chunk-5R2KYOSL.js",
+          "public/assets/chunk-5WBQZJJG.js",
+          "public/assets/chunk-CIOCGWOO.js",
+          "public/assets/chunk-JE3MPJCU.js",
+          "public/assets/chunk-K2UQUJ7T.js",
+          "public/assets/chunk-LBEOBG6V.js",
+          "public/assets/chunk-NKFCRMNW.js",
+          "public/assets/chunk-QXIWUMYG.js",
+          "public/assets/chunk-QYOSBQHB.js",
+          "public/assets/chunk-R6VQYRHA.js",
+          "public/assets/chunk-TMZD32VO.js",
+          "public/assets/chunk-TRSJKIEA.js",
+          "public/assets/chunk-VGZ562NK.js",
+          "public/assets/chunk-VRE5EXCW.js",
+          "public/assets/chunk-WLBUSIV5.js",
+          "public/assets/chunk-Y2BZSBVZ.js",
+          "public/assets/chunk-Z2I736Z3.js",
+          "public/assets/chunk-Z2UBFL7I.js",
+          "public/assets/chunk-ZD4VHQVH.js",
+          "public/assets/chunk-ZSQ5A4HC.js",
+          "public/assets/layout-SO3JE5MQ.js",
+          "public/assets/page-MJ7R6KBO.js"
+        ],
+        "raw": 537040,
+        "gzip": 185305,
+        "brotli": 178278
+      },
+      "/dashboard/weather/": {
+        "files": [
+          "public/assets/app.js",
+          "public/assets/chunk-4EQXD464.js",
+          "public/assets/chunk-4Q2624SZ.js",
+          "public/assets/chunk-5R2KYOSL.js",
+          "public/assets/chunk-5WBQZJJG.js",
+          "public/assets/chunk-CIOCGWOO.js",
+          "public/assets/chunk-JE3MPJCU.js",
+          "public/assets/chunk-K2UQUJ7T.js",
+          "public/assets/chunk-LBEOBG6V.js",
+          "public/assets/chunk-NKFCRMNW.js",
+          "public/assets/chunk-QXIWUMYG.js",
+          "public/assets/chunk-R6VQYRHA.js",
+          "public/assets/chunk-TRSJKIEA.js",
+          "public/assets/chunk-VGZ562NK.js",
+          "public/assets/chunk-VRE5EXCW.js",
+          "public/assets/chunk-WLBUSIV5.js",
+          "public/assets/chunk-Y2BZSBVZ.js",
+          "public/assets/chunk-Z2I736Z3.js",
+          "public/assets/chunk-Z2UBFL7I.js",
+          "public/assets/chunk-ZD4VHQVH.js",
+          "public/assets/chunk-ZSQ5A4HC.js",
+          "public/assets/layout-SO3JE5MQ.js",
+          "public/assets/page-WEK52TGK.js"
+        ],
+        "raw": 1617604,
+        "gzip": 483191,
+        "brotli": 453541
+      },
+      "/dashboard/driver/": {
+        "files": [
+          "public/assets/app.js",
+          "public/assets/chunk-4EQXD464.js",
+          "public/assets/chunk-4Q2624SZ.js",
+          "public/assets/chunk-5R2KYOSL.js",
+          "public/assets/chunk-5WBQZJJG.js",
+          "public/assets/chunk-CIOCGWOO.js",
+          "public/assets/chunk-JE3MPJCU.js",
+          "public/assets/chunk-K2UQUJ7T.js",
+          "public/assets/chunk-LBEOBG6V.js",
+          "public/assets/chunk-NKFCRMNW.js",
+          "public/assets/chunk-QXIWUMYG.js",
+          "public/assets/chunk-R6VQYRHA.js",
+          "public/assets/chunk-TRSJKIEA.js",
+          "public/assets/chunk-VGZ562NK.js",
+          "public/assets/chunk-VRE5EXCW.js",
+          "public/assets/chunk-WLBUSIV5.js",
+          "public/assets/chunk-Y2BZSBVZ.js",
+          "public/assets/chunk-Z2I736Z3.js",
+          "public/assets/chunk-Z2UBFL7I.js",
+          "public/assets/chunk-ZD4VHQVH.js",
+          "public/assets/chunk-ZSQ5A4HC.js",
+          "public/assets/layout-SO3JE5MQ.js"
+        ],
+        "raw": 523678,
+        "gzip": 179366,
+        "brotli": 172677
+      }
+    },
+    "css_inputs": [
+      "app/styles/globals.css",
+      "node_modules/maplibre-gl/dist/maplibre-gl.css"
+    ]
+  },
+  "build_median": 0.809,
+  "verify": 0,
+  "browser_ok": true,
+  "browser_rc": 0
+}
